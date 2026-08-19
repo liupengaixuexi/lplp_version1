@@ -1,3 +1,0 @@
-E:/calc_project/build/CMakeFiles/calc.dir
-E:/calc_project/build/CMakeFiles/edit_cache.dir
-E:/calc_project/build/CMakeFiles/rebuild_cache.dir
